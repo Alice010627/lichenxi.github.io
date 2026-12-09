@@ -1,0 +1,1 @@
+Chenxi Portfolio V12 — updated from V11. Open index.html. Royal T brand logos are cropped from user-supplied logo reference screenshots; three project illustrations are conceptual SVGs, not actual company promotional material or dashboards. Edit data.js for project copy. The marketing campaign, analytics, and tvN illustrations are shared between home cards and detail pages.
